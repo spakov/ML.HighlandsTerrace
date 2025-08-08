@@ -1,0 +1,162 @@
+{
+  "Name": "Highlands Terrace",
+  "Description": "Take in the beauty of this sizeable terraced plot of land, featuring a river and a waterfall, with plenty of space to build your dream farm. But be wary of monsters at night!",
+  "Icon": "icon.png",
+  "Buildings": {
+    "Farmhouse": {
+      "X": 154,
+      "Y": 38
+    },
+    "GrandpaShrine": {
+      "X": 97,
+      "Y": 15
+    },
+    "Greenhouse": {
+      "X": 168,
+      "Y": 32
+    },
+    "PetBowl": {
+      "X": 146,
+      "Y": 38
+    },
+    "ShippingBin": {
+      "X": 163,
+      "Y": 37
+    },
+    "SpouseArea": {
+      "X": 150,
+      "Y": 28
+    }
+  },
+  "EntryPoints": {
+    "Backwoods": {
+      "X": 122,
+      "Y": 0
+    },
+    "BusStop": {
+      "X": 191,
+      "Y": 43
+    },
+    "FarmCave": {
+      "X": 139,
+      "Y": 14
+    },
+    "Forest": {
+      "X": 84,
+      "Y": 127
+    }
+  },
+  "Forage": {
+    "BeachForage": true,
+    "ForestForage": true
+  },
+  "Game": {
+    "SpawnMonstersAtNight": true
+  },
+  "PlaceBuildings": {
+    "SkipRaisingAnimalsQuest": true,
+    "Coops": [
+      {
+        "At": {
+          "X": 31,
+          "Y": 15
+        },
+        "BrownChickens": [
+          {
+            "Name": "Bebe"
+          }
+        ],
+        "WhiteChickens": [
+          {
+            "Name": "Bobo"
+          }
+        ]
+      }
+    ],
+    "SlimeHutches": [
+      {
+        "At": {
+          "X": 174,
+          "Y": 46
+        },
+        "SkipEvent": true,
+        "BlackSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ],
+        "BlueSlimes": [
+          {
+            "Sex": "Female",
+            "ForceSpecial": false
+          }
+        ],
+        "CopperSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ],
+        "DiamondSlimes": [
+          {
+            "ForceSpecial": true
+          }
+        ],
+        "GoldSlimes": [
+          {
+            "Sex": "Female",
+            "ForceSpecial": false
+          }
+        ],
+        "GreenSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ],
+        "IronSlimes": [
+          {
+            "Sex": "Female",
+            "ForceSpecial": false
+          }
+        ],
+        "PrismaticSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ],
+        "PurpleSlimes": [
+          {
+            "Sex": "Female",
+            "ForceSpecial": false
+          }
+        ],
+        "RedSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ],
+        "SeaSlimes": [
+          {
+            "ForceSpecial": false
+          }
+        ],
+        "TigerSlimes": [
+          {
+            "Sex": "Female",
+            "ForceSpecial": false
+          }
+        ],
+        "YellowSlimes": [
+          {
+            "Sex": "Male",
+            "ForceSpecial": false
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "Name": "Abandoned Building",
+  "MapFile": "HighlandsTerrace.AbandonedBuilding.tmx",
+  "DefaultEntryPoint": {
+    "X": 5,
+    "Y": 8
+  },
+  "Music": {
+    "Playlist": [
+      {
+        "AudioCue": "sad_kid"
+      }
+    ]
+  },
+  "Indoors": {
+    "Lighting": {
+      "AmbientLighting": {
+        "Daytime": {
+          "Red": 128,
+          "Green": 128,
+          "Blue": 156
+        },
+        "Nighttime": {
+          "Red": 196,
+          "Green": 196,
+          "Blue": 224
+        }
+      }
+    }
+  },
+  "Warps": {
+    "AppendMode": "Replace",
+    "WarpLocations": [
+      {
+        "To": "Farm",
+        "WarpPairs": [
+          {
+            "From": {
+              "X": 5,
+              "Y": 9
+            },
+            "To": {
+              "X": 12,
+              "Y": 1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

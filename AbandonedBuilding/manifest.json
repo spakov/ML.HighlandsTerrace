@@ -1,0 +1,10 @@
+{
+  "Name": "Highlands Terrace (Abandoned Building)",
+  "Author": "Spakov",
+  "Version": "0.0.1",
+  "UniqueID": "Spakov.HighlandsTerrace.AbandonedBuilding",
+  "MinimumApiVersion": "4.1.0",
+  "ContentPackFor": {
+    "UniqueID": "Spakov.MapLoader"
+  }
+}

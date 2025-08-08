@@ -1,0 +1,457 @@
+{
+  "MapFile": "HighlandsTerrace.Farm.tmx",
+  "DefaultEntryPoint": {
+    "X": 148,
+    "Y": 16
+  },
+  "Game": {
+    "SignDownArrow": true
+  },
+  "GroundItems": [
+    {
+      "MaximumOnGround": 3,
+      "Area": {
+        "At": {
+          "X": 84,
+          "Y": 28
+        },
+        "Width": 2,
+        "Height": 2
+      },
+      "ItemSets": [
+        {
+          "MaximumPerDay": 2,
+          "During": {
+            "Spring": true,
+            "Summer": true,
+            "Fall": true,
+            "Winter": false
+          },
+          "Items": [
+            {
+              "GameItem": "Snail",
+              "Chance": 50
+            },
+            {
+              "GameItem": "Driftwood",
+              "Chance": 50
+            },
+            {
+              "GameItem": "Green Algae",
+              "Chance": 50
+            }
+          ]
+        },
+        {
+          "MaximumPerDay": 1,
+          "During": {
+            "Spring": false,
+            "Summer": false,
+            "Fall": false,
+            "Winter": true
+          },
+          "Items": [
+            {
+              "GameItem": "Pearl",
+              "Chance": 20
+            },
+            {
+              "GameItem": "Artifact Trove",
+              "Chance": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "Lamps": {
+    "AppendMode": "Replace",
+    "LampTiles": [
+      {
+        "Layer": "AlwaysFront",
+        "At": {
+          "X": 109,
+          "Y": 124
+        },
+        "TileID": {
+          "Day": 369,
+          "Night": 368
+        },
+        "LightType": "Sconce"
+      }
+    ]
+  },
+  "Outdoors": {
+    "ArtifactSpots": {
+      "Artifacts": [
+        {
+          "GameItem": "Potato",
+          "During": {
+            "Spring": true,
+            "Summer": true,
+            "Fall": true,
+            "Winter": true
+          },
+          "Chance": 100,
+          "StackSize": {
+            "Minimum": 3,
+            "Maximum": 5
+          }
+        }
+      ]
+    },
+    "Basics": {
+      "Buildable": true,
+      "DigClayChance": 5,
+      "DirtDecayChance": 10,
+      "GiantCrops": true,
+      "GreenRainSpawns": true,
+      "Plantable": true
+    },
+    "DailyStumps": {
+      "AppendMode": "Replace",
+      "At": [
+        {
+          "X": 176,
+          "Y": 61
+        }
+      ]
+    },
+    "Debris": {
+      "SpawnOnNewMonth": true,
+      "SpawnOnNewYear": true
+    },
+    "FishingAreas": {
+      "DefaultType": "RiverFish",
+      "MakeOceanTropical": false,
+      "LakeFish": [
+        {
+          "At": {
+            "X": 53,
+            "Y": 19
+          },
+          "Width": 35,
+          "Height": 24
+        }
+      ],
+      "OceanFish": [
+        {
+          "At": {
+            "X": 107,
+            "Y": 120
+          },
+          "Width": 85,
+          "Height": 8
+        }
+      ]
+    },
+    "Forage": {
+      "MinimumPerDay": 2,
+      "MaximumPerDay": 6,
+      "MaximumOnGround": 8,
+      "Items": [
+        {
+          "GameItem": "Potato",
+          "During": {
+            "Spring": true,
+            "Summer": true,
+            "Fall": true,
+            "Winter": true
+          },
+          "Chance": 100
+        }
+      ]
+    },
+    "Grass": {
+      "Spread": true,
+      "SpreadInWinter": true,
+      "SurviveInWinter": false,
+      "NewYearSpawnMode": "Paths"
+    },
+    "OutdoorSounds": {
+      "AppendMode": "Replace",
+      "BabblingBrookSounds": [
+        {
+          "X": 54,
+          "Y": 12
+        },
+        {
+          "X": 55,
+          "Y": 12
+        }
+      ],
+      "BigWaterfallSounds": [
+        {
+          "X": 178,
+          "Y": 120
+        },
+        {
+          "X": 181,
+          "Y": 120
+        }
+      ]
+    },
+    "PlaceFences": [
+      {
+        "Type": "WoodFence",
+        "At": [
+          {
+            "At": {
+              "X": 29,
+              "Y": 15
+            },
+            "Height": 8
+          },
+          {
+            "At": {
+              "X": 30,
+              "Y": 22
+            },
+            "Width": 3
+          },
+          {
+            "At": {
+              "X": 35,
+              "Y": 22
+            },
+            "Width": 3
+          },
+          {
+            "At": {
+              "X": 38,
+              "Y": 15
+            },
+            "Height": 8
+          }
+        ]
+      },
+      {
+        "Type": "Gate",
+        "At": [
+          {
+            "At": {
+              "X": 33,
+              "Y": 22
+            },
+            "Width": 2
+          }
+        ]
+      }
+    ],
+    "Quarry": {
+      "Area": {
+        "At": {
+          "X": 85,
+          "Y": 19
+        },
+        "Width": 16,
+        "Height": 8
+      }
+    },
+    "Trees": {
+      "AppendMode": "Replace",
+      "MushroomTrees": [
+        {
+          "X": 179,
+          "Y": 42
+        }
+      ]
+    },
+    "Weeds": {
+      "Disable": true,
+      "MinimumPerDay": 1,
+      "MaximumPerDay": 10,
+      "NewYearMultiplier": 20
+    }
+  },
+  "Overrides": {
+    "AlwaysSeason": "Winter",
+    "ForageEverywhere": false,
+    "TreesPlantableEverywhere": false
+  },
+  "Strings": [
+    {
+      "Key": "Backwoods",
+      "Value": "` Backwoods"
+    },
+    {
+      "Key": "BusStop",
+      "Value": "> Pelican Town"
+    },
+    {
+      "Key": "Forest",
+      "Value": "_ Cindersap Forest"
+    },
+    {
+      "Key": "ShortcutCave",
+      "Value": "` Shortcut Cave"
+    }
+  ],
+  "Warps": {
+    "AppendMode": "Replace",
+    "WarpLocations": [
+      {
+        "To": "Backwoods",
+        "WarpPairs": [
+          {
+            "From": {
+              "X": 121,
+              "Y": -1
+            },
+            "To": {
+              "X": 13,
+              "Y": 39
+            }
+          },
+          {
+            "From": {
+              "X": 122,
+              "Y": -1
+            },
+            "To": {
+              "X": 14,
+              "Y": 39
+            }
+          },
+          {
+            "From": {
+              "X": 122,
+              "Y": -1
+            },
+            "To": {
+              "X": 14,
+              "Y": 39
+            }
+          }
+        ]
+      },
+      {
+        "To": "BusStop",
+        "WarpPairs": [
+          {
+            "From": {
+              "X": 192,
+              "Y": 42
+            },
+            "To": {
+              "X": 11,
+              "Y": 22
+            }
+          },
+          {
+            "From": {
+              "X": 192,
+              "Y": 43
+            },
+            "To": {
+              "X": 11,
+              "Y": 23
+            }
+          },
+          {
+            "From": {
+              "X": 192,
+              "Y": 44
+            },
+            "To": {
+              "X": 11,
+              "Y": 24
+            }
+          }
+        ]
+      },
+      {
+        "To": "FarmCave",
+        "WarpPairs": [
+          {
+            "From": {
+              "X": 139,
+              "Y": 13
+            },
+            "To": {
+              "X": 8,
+              "Y": 11
+            }
+          }
+        ],
+        "Forest": [
+          {
+            "From": {
+              "X": 83,
+              "Y": 128
+            },
+            "To": {
+              "X": 67,
+              "Y": 0
+            }
+          },
+          {
+            "From": {
+              "X": 84,
+              "Y": 128
+            },
+            "To": {
+              "X": 68,
+              "Y": 0
+            }
+          },
+          {
+            "From": {
+              "X": 85,
+              "Y": 128
+            },
+            "To": {
+              "X": 69,
+              "Y": 0
+            }
+          }
+        ]
+      },
+      {
+        "To": "Farm",
+        "WarpPairs": [
+          {
+            "From": {
+              "X": 20,
+              "Y": 12
+            },
+            "To": {
+              "X": 173,
+              "Y": 13
+            }
+          },
+          {
+            "From": {
+              "X": 172,
+              "Y": 13
+            },
+            "To": {
+              "X": 19,
+              "Y": 12
+            }
+          },
+          {
+            "From": {
+              "X": 8,
+              "Y": 92
+            },
+            "To": {
+              "X": 182,
+              "Y": 98
+            }
+          },
+          {
+            "From": {
+              "X": 183,
+              "Y": 98
+            },
+            "To": {
+              "X": 9,
+              "Y": 92
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

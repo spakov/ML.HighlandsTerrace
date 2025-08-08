@@ -1,0 +1,156 @@
+{
+  "UseMapMusic": true,
+  "Decor": {
+    "Flooring": "52",
+    "Wallpaper": "111"
+  },
+  "Gift": {
+    "At": {
+      "X": 3,
+      "Y": 9
+    },
+    "AppendMode": "Replace",
+    "Items": [
+      {
+        "GameItem": "Parsnip Seeds",
+        "Count": 9
+      },
+      {
+        "GameItem": "Jazz Seeds",
+        "Count": 9
+      },
+      {
+        "GameItem": "Cauliflower Seeds",
+        "Count": 9
+      },
+      {
+        "GameItem": "Mixed Seeds",
+        "Count": 9
+      },
+      {
+        "GameItem": "Wooden Blade",
+        "Count": 1
+      }
+    ]
+  },
+  "PlaceFurniture": {
+    "AppendMode": "Append",
+    "Pieces": [
+      {
+        "GameItem": "Bed",
+        "At": {
+          "X": 1,
+          "Y": 4
+        }
+      },
+      {
+        "GameItem": "Stone Fireplace",
+        "At": {
+          "X": 9,
+          "Y": 4
+        }
+      },
+      {
+        "GameItem": "'Jade Hills Extended'",
+        "At": {
+          "X": 4,
+          "Y": 1
+        }
+      },
+      {
+        "GameItem": "TriangleWindow",
+        "At": {
+          "X": 3,
+          "Y": 1
+        }
+      },
+      {
+        "GameItem": "TriangleWindow",
+        "At": {
+          "X": 8,
+          "Y": 1
+        }
+      },
+      {
+        "GameItem": "Floor TV",
+        "At": {
+          "X": 5,
+          "Y": 4
+        }
+      },
+      {
+        "GameItem": "Walnut Bench",
+        "At": {
+          "X": 5,
+          "Y": 6
+        },
+        "Rotations": 2
+      },
+      {
+        "GameItem": "Walnut Table",
+        "At": {
+          "X": 9,
+          "Y": 7
+        },
+        "Holding": {
+          "GameItem": "Small Plant",
+          "At": {
+            "X": 9,
+            "Y": 7
+          }
+        }
+      },
+      {
+        "GameItem": "Walnut Chair",
+        "At": {
+          "X": 9,
+          "Y": 6
+        }
+      },
+      {
+        "GameItem": "Walnut Chair",
+        "At": {
+          "X": 10,
+          "Y": 6
+        }
+      },
+      {
+        "GameItem": "Walnut Chair",
+        "At": {
+          "X": 9,
+          "Y": 9
+        },
+        "Rotations": 2
+      },
+      {
+        "GameItem": "3",
+        "At": {
+          "X": 10,
+          "Y": 9
+        },
+        "Rotations": 2
+      },
+      {
+        "GameItem": "Manicured Pine",
+        "At": {
+          "X": 1,
+          "Y": 10
+        }
+      },
+      {
+        "GameItem": "Dark Rug",
+        "At": {
+          "X": 2,
+          "Y": 9
+        }
+      },
+      {
+        "GameItem": "Decorative Barrel",
+        "At": {
+          "X": 6,
+          "Y": 10
+        }
+      }
+    ]
+  }
+}
